@@ -1,0 +1,512 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.6;
+    background: #fff;
+    color: #333;
+    padding: 10px 60px;
+    overflow-x: hidden;
+}
+
+/* Navbar */
+header {
+    padding: 10px 60px;
+    margin-bottom: 45px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #007BFF
+}
+
+.logo img {
+    height: 140px;
+    width: 200px;
+    position: relative;
+}
+
+.nav-links {
+    list-style: nome;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: nome;
+    color: #333;
+    font-weight: 500;
+}
+
+.btn-primary {
+    background: #1E90FF;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: nome;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.bnt-primary:hover {
+    background: #007BFF;
+}
+
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    min-height: 100vh;
+    padding: 60px 100px;
+    margin-top: -180px;
+}
+
+.hero-text {
+    flex: 1;
+    margin-top: 90px;
+}
+
+.subtitle {
+    color: #007BFF;
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    font-weight: bold;
+    color: #1a2a4f;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-text .description {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 25px;
+    margin-top: 20px;
+}
+
+.stats {
+    display: flex;
+    gap: 80px;
+    margin-top: 120px;
+}
+
+.stats div {
+    text-align: center;
+    font-size: 14px;
+    color: #444;
+}
+
+.stats strong {
+    font-size: 22px;
+    color: #1a2a4f;
+}
+
+/* Hero Image */
+.hero-image {
+    flex: 1;
+    text-align: center;
+}
+
+.hero-image img {
+    max-width: 150%;
+    height: auto;
+}
+
+/*Section - equipe médica */
+
+.about-doctors {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    background: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.about-doctors img {
+    width: 500px;
+    height: auto;
+    border-radius: 12px;
+}
+
+.content {
+    flex: 1;
+}
+
+.content p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.features {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 50px;
+}
+
+.features li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.features li::before {
+    content: "✔";
+    color: #007BFF;
+}
+/* Section Nossos Serviços */
+.services {
+    background: #FAFAFA;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.services h2 {
+    font-size: 32px; /* Tamanho da fonte do título */
+    color: #1b2a4f; /* Cor azul escuro */
+    margin-bottom: 20px; /* Espaço abaixo do título */
+}
+
+.description {
+    font-size: 16px; /* Tamanho da fonte do parágrafo */
+    color: #555; /* Cinza médio para o texto */
+    line-height: 1.6;
+    margin-bottom: 20px; /* Espaçamento entre as linhas do parágrafo */
+}
+
+.service-cards {
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+    margin-bottom: 80px;
+}
+
+.card {
+    width: 300px;
+    background: #FFF;
+    color: red;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.card img {
+    border-radius: 20px;
+    width: 40px;
+    height: 40px;
+    background: #EFFAFD;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+/* Section Nossos Médicos */
+.doctors {
+    background: #FFF; /* Define o fundo branco da seção */
+    margin-top: 150px; /* Cria espaço acima da seção */
+    display: flex; /* Usa layout flexível */
+    flex-direction: column; /* Organiza os itens em coluna */
+    justify-content: center; /* Centraliza horizontalmente os itens */
+    align-items: center; /* Centraliza verticalmente os itens */
+    gap: 20px; /* Espaçamento entre os elementos internos */
+}
+
+.doctors h2 {
+    font-size: 32px; /* Define o tamanho do título */
+    color: #0B4870; /* Define a cor azul escuro do texto */
+    margin-bottom: 20px; /* Espaço abaixo do título */
+    margin-top: 20px;
+}
+
+.doctor-cards {
+    display: flex; /* Exibe os cartões lado a lado */
+    flex-direction: row; /* Organiza os cartões em linha */
+    gap: 25px; /* Espaçamento horizontal entre os cartões */
+    margin-bottom: 80px; /* Espaço inferior da seção de cartões */
+}
+
+.card {
+    width: 380px; /* Largura fixa do cartão */
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1); /* Sombra sutil ao redor do cartão */
+    background: #FFF; /* Fundo branco do cartão */
+    border-radius: 10px; /* Arredonda os cantos do cartão */
+    padding: 20px; /* Espaçamento interno do conteúdo */
+    text-align: center; /* Centraliza o texto no cartão */
+    color: #333; /* Define a cor padrão do texto */
+}
+
+.card img {
+    border-radius: 50%; /* Deixa a imagem em formato circular */
+    width: 145px; /* Largura da imagem do médico */
+    height: 145px; /* Altura da imagem do médico */
+    background: #FFF4AD; /* Fundo claro para a imagem */
+}
+
+.card h3 {
+    margin-bottom: 10px; /* Espaço abaixo do nome do médico */
+    margin-top: 10px; /* Espaço acima do nome do médico */
+}
+
+.social-links {
+    gap: 25px; /* Espaçamento entre os ícones sociais */
+    margin-top: 10px; /* Espaço acima do grupo de ícones */
+}
+
+.social-links a {
+    text-decoration: none; /* Remove sublinhado dos links */
+    color: #0B70B7; /* Cor azul dos ícones/link */
+    transition: color 0.3s ease; /* Suaviza a mudança de cor no hover */
+}
+
+.social-links img {
+    width: 24px; /* Define a largura dos ícones sociais */
+    height: 24px; /* Define a altura dos ícones sociais */
+    margin-right: 15px; /* Espaço lateral entre os ícones */
+    margin-top: 15px; /* Espaço superior dos ícones sociais */
+}
+
+/* Section Contato */
+.contact {
+    background: #FAFAFE; /* Fundo claro da seção de contato */
+    margin-top: 30px; /* Espaço acima da seção */
+    display: flex; /* Usa layout flexível */
+    flex-direction: column; /* Organiza os itens em coluna */
+    align-items: center; /* Centraliza horizontalmente os itens */
+    justify-content: center; /* Centraliza verticalmente os itens */
+    gap: 80px; /* Espaçamento entre os elementos internos */
+}
+
+.contact h2 {
+    font-size: 32px; /* Tamanho da fonte do título */
+    color: #0B4870; /* Cor azul escuro do título */
+    margin-top: 10px; /* Espaço acima do título */
+    margin-bottom: 10px; /* Espaço abaixo do título */
+    text-align: center; /* Centraliza o texto */
+}
+
+.contact p {
+    text-align: center; /* Centraliza o texto */
+}
+
+.contact-container {
+    display: flex; /* Usa layout flexível */
+    flex-direction: row; /* Organiza os itens em linha */
+    flex: 1; /* Ocupa toda a largura disponível */
+    justify-content: center; /* Centraliza horizontalmente os itens */
+    align-items: stretch; /* Faz as colunas terem a mesma altura */
+    gap: 80px; /* Espaçamento entre as colunas */
+    padding: 20px; /* Espaçamento interno do container */
+}
+
+.contact-info {
+    background: #FFF; /* Fundo branco para informações de contato */
+    display: flex; /* Usa layout flexível */
+    flex: 1; /* Ocupa metade da largura disponível */
+    flex-direction: column; /* Organiza os itens em coluna */
+    align-items: center; /* Centraliza os elementos */
+    gap: 20px; /* Espaçamento entre os elementos internos */
+    padding: 20px; /* Espaço interno */
+    margin-bottom: 20px; /* Espaço inferior (para ajuste visual) */
+}
+
+.contact-item {
+    display: flex; /* Usa layout flexível */
+    flex-direction: row; /* Ícone e texto lado a lado */
+    align-items: center; /* Alinha verticalmente os itens */
+    gap: 15px; /* Espaçamento entre ícone e texto */
+    margin-bottom: 15px; /* Espaço inferior de cada item */
+}
+
+.contact-form {
+    background: #FFF; /* Fundo branco para o formulário */
+    display: flex; /* Usa layout flexível */
+    flex-direction: column; /* Organiza os campos em coluna */
+    align-items: center; /* Centraliza os elementos */
+    justify-content: center; /* Centraliza verticalmente */
+    gap: 25px; /* Espaçamento entre os elementos internos */
+    padding: 20px; /* Espaço interno do bloco */
+    max-width: 480px; /* Define largura máxima */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra sutil */
+    border-radius: 8px; /* Bordas suavemente arredondadas */
+}
+
+.contact-form h2 {
+    font-size: 32px; /* Tamanho do título do formulário */
+    color: #0B4870; /* Cor azul escuro do título */
+    margin-top: 10px; /* Espaço acima do título */
+    margin-bottom: 10px; /* Espaço abaixo do título */
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form button {
+    width: 80%; /* Largura dos campos e botão */
+    padding: 10px; /* Espaçamento interno */
+    margin-bottom: 40px; /* Espaço abaixo de cada campo */
+    border: none; /* Remove a borda padrão */
+    outline: none; /* Remove o contorno no foco */
+    border-radius: 6px; /* Bordas arredondadas */
+    font-size: 16px; /* Tamanho da fonte */
+}
+
+form input,
+form textarea {
+    background: #FAFAFE; /* Fundo claro dos campos */
+    border: 1px solid #ddd; /* Borda cinza clara */
+}
+
+/* Section Newsletter */
+.newsletter {
+    display: flex; /* Usa layout flexível */
+    flex-direction: column; /* Organiza os itens em coluna */
+    background: #2AAMPF; /* Fundo azul escuro */
+    color: #fff; /* Texto branco */
+    padding: 40px 20px; /* Espaçamento interno */
+    text-align: center; /* Centraliza o texto */
+    margin-bottom: 80px;
+    justify-content: center;
+    align-items: center;
+}
+
+.newsletter h2 {
+    font-size: 36px; /* Tamanho do título */
+    margin-bottom: 15px; /* Espaço abaixo do título */
+}
+
+.newsletter p {
+    font-size: 18px; /* Tamanho do título */
+    margin-bottom: 25px; /* Espaço abaixo do título */
+}
+
+.newsletter input[type="email"] {
+    padding: 12px; /* Espaçamento interno do campo */
+    width: 300px; /* Largura fixa do campo */
+    border: none; /* Remove a borda padrão */
+    border-radius: 6px; /* Bordas arredondadas */
+    margin-right: 10px; /* Espaço à direita do campo */
+    font-size: 20px; /* Tamanho da fonte */
+}
+
+.subscribe-container {
+    display: flex; /* Coloca input e botão lado a lado */
+    align-items: center; /* Alinha verticalmente */
+    background: #fff; /* Fundo branco do campo */
+    border-radius: 8px; /* Bordas arredondadas */
+    overflow: hidden; /* Esconde cantos do botão */
+    width: 480px; /* Largura do componente */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* Leve sombra */
+}
+
+.subscribe-container input {
+    flex: 1; /* Ocupa todo o espaço restante */
+    padding: 12px 16px; /* Espaçamento interno */
+    border: none; /* Remove bordas padrão */
+    outline: none; /* Remove foco */
+    font-size: 16px; /* Tamanho da fonte */
+    color: #333; /* Cor do texto */
+}
+
+.subscribe-container input::placeholder {
+    color: #999; /* Cor do placeholder */
+}
+
+.subscribe-container button {
+    background: #1E90FF; /* Azul do botão */
+    color: #fff; /* Texto branco */
+    border: none; /* Remove borda */
+    padding: 12px 20px; /* Espaçamento interno */
+    cursor: pointer; /* Muda o cursor ao passar */
+    font-size: 16px; /* Tamanho da fonte */
+    font-weight: 600; /* Deixa o texto levemente negrito */
+    transition: background 0.3s ease; /* Transição suave no hover */
+    border-radius: 10px; /* Bordas arredondadas no botão */
+    margin-right: 5px; /* Espaço à direita do botão */
+}
+
+.subscribe-container button:hover {
+    background: #0070FF; /* Azul mais escuro ao passar o mouse */
+}
+
+/* Footer */
+.footer {
+    background-color: #13a7e7;        /* Fundo azul escuro */
+    color: #fff;                      /* Texto branco */
+    display: flex;                    /* Alinha as duas colunas */
+    justify-content: space-around;    /* Espaço entre esquerda e direita */
+    align-items: center;              /* Centraliza verticalmente */
+    padding: 40px 80px;               /* Espaçamento interno */
+    flex-wrap: wrap;                  /* Adapta em telas menores */
+    font-family: 'Poppins', sans-serif;
+    gap: 50px;                        /* Espaçamento entre os elementos */
+}
+
+/* Coluna esquerda */
+.footer-left {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+}
+
+.logo h1 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #fff;
+}
+
+/* Ícones das redes sociais */
+.social-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.social-icons img {
+    width: 28px;
+    height: 28px;
+    transition: transform 0.3s ease;
+}
+
+.social-icons img:hover {
+    transform: scale(1.1);
+}

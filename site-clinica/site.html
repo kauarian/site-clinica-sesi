@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pata Feliz - Clínica Veterinária</title>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #8B5E3C;
+      --secondary: #5B3C25;
+      --accent: #F0D7A5;
+      --light: #fff8f0;
+      --text: #2f2f2f;
+    }
+
+    * { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { font-family:'Raleway', sans-serif; background-color:var(--light); color:var(--text); line-height:1.6; }
+
+    header { background-color:var(--primary); color:white; padding:20px 0; text-align:center; position:sticky; top:0; z-index:1000; box-shadow:0 2px 6px rgba(0,0,0,0.2);}
+    nav { margin-top:10px; }
+    nav a { color:white; margin:0 15px; text-decoration:none; font-weight:bold; transition:color 0.3s; }
+    nav a:hover { color:var(--accent); }
+
+    section { padding:80px 20px; max-width:1200px; margin:auto; text-align:center; opacity:0; transform:translateY(40px); transition:all 0.8s ease; }
+    section.show { opacity:1; transform:translateY(0); }
+
+    .title { font-size:2.2em; margin-bottom:40px; color:var(--primary); font-weight:bold; }
+    .intro img { max-width:450px; width:100%; border-radius:12px; margin-bottom:20px; box-shadow:0 4px 12px rgba(0,0,0,0.15); }
+
+    .grid { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; align-items:center; }
+    .card, .circle, .photo, .product, .testimonial { background-color:var(--accent); padding:20px; border-radius:12px; box-shadow:0 4px 8px rgba(0,0,0,0.1); color:var(--text); text-align:center; }
+
+    .circle { width:140px; height:140px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:bold; font-size:1.1em; }
+    .photo, .product { width:200px; height:auto; display:flex; align-items:center; justify-content:center; }
+
+    /* FOTO DESTAQUE */
+    .photo.destaque { width:80%; margin:0 auto 40px auto; display:flex; justify-content:center; }
+    .photo.destaque img { width:100%; max-width:600px; border-radius:20px; box-shadow:0 8px 20px rgba(0,0,0,0.15); opacity:0; transform:scale(0.9); transition:all 0.8s ease; }
+    .photo.destaque img.show { opacity:1; transform:scale(1); }
+
+    /* GRID GALERIA CENTRALIZADA */
+    #galeria .grid.grid-center { display:flex; justify-content:center; flex-wrap:wrap; gap:20px; }
+    #galeria .grid .photo img { width:100%; border-radius:15px; box-shadow:0 5px 15px rgba(0,0,0,0.1); transition:transform 0.3s ease, box-shadow 0.3s ease, opacity 0.8s ease; opacity:0; transform:scale(0.9); }
+    #galeria .grid .photo img.show { opacity:1; transform:scale(1); }
+    #galeria .grid .photo img:hover { transform:scale(1.05); box-shadow:0 8px 20px rgba(0,0,0,0.2); }
+
+    .testimonial { width:320px; font-style:italic; font-size:1em; position:relative; }
+    .testimonial::before, .testimonial::after { content:'"'; font-size:26px; color:var(--secondary); }
+
+    footer { background-color:var(--secondary); color:white; padding:30px 20px; text-align:center; margin-top:40px; }
+    .contact p { margin:8px 0; }
+    .contact img { width:120px; margin-top:20px; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.15); }
+
+    @media(max-width:768px){
+      .circle, .product, .testimonial, .photo { width:100%; max-width:320px; }
+      .photo.destaque img { width:100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Pata Feliz</h1>
+    <p>Cuidando com amor dos seus melhores amigos</p>
+    <nav>
+      <a href="#quem-somos">Quem Somos</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#produtos">Produtos</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section class="intro show">
+    <img src="https://www.petz.com.br/blog/wp-content/uploads/2019/05/especialidades-veterinarias-1.jpg" alt="Veterinário cuidando de cachorro">
+    <h2>Saúde e bem-estar para os seus bichinhos!</h2>
+  </section>
+
+  <section id="quem-somos">
+    <div class="title">Quem Somos</div>
+    <div class="grid">
+      <div class="card">Nossa missão é garantir saúde e bem-estar aos pets, unindo excelência técnica com empatia, para oferecer cuidados médicos de qualidade com afeto e respeito.</div> <img src=""
+      <div class="card">A Pata Amiga nasceu do sonho de profissionais apaixonados por animais, unindo excelência técnica com carinho, respeito e empatia. O nome simboliza a conexão de confiança entre humanos e pets, reforçando o compromisso de ser mais que uma clínica: um espaço de acolhimento, amor e bem-estar.</div>
+  </section>
+
+  <section id="servicos">
+    <div class="title">Serviços</div>
+    <div class="grid">
+      <div class="circle">Consultas</div>
+      <div class="circle">Vacinação</div>
+      <div class="circle">Exames</div>
+      <div class="circle">Banho & Tosa</div>
+    </div>
+  </section>
+
+  <section id="produtos">
+    <div class="title">Produtos</div>
+    <div class="grid">
+      <div class="product">Rações</div>
+      <div class="product">Brinquedos</div>
+      <div class="product">Remédios</div>
+      <div class="product">Coleiras</div>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section id="galeria">
+    <div class="title">Galeria de Fotos</div>
+
+    <!-- FOTO DESTAQUE -->
+    <div class="photo destaque">
+      <img src="https://love.doghero.com.br/wp-content/uploads/2018/12/golden-retriever-1.png" alt="Cachorro destaque">
+    </div>
+
+    <!-- GRID COM OUTRAS FOTOS CENTRALIZADAS -->
+    <div class="grid grid-center">
+      <div class="photo">
+        <img src="https://ingresse.unibrasil.com.br/wp-content/uploads/2020/04/0005_Medicina-Veterin%C3%A1ria-1200x675.png" alt="foto 2">
+      </div>
+      <div class="photo">
+        <img src="https://www.portaldodog.com.br/wp-content/uploads/2020/09/Escolher-veterina%CC%81rio-para-cachorro-4.jpg" alt="foto 3">
+      </div>
+      <div class="photo">
+        <img src="https://s.zst.com.br/cms-assets/2024/08/raca-de-cachorro_2.webp" alt="foto 4">
+      </div>
+    </div>
+  </section>
+
+  <section id="depoimentos">
+    <div class="title">Depoimentos</div>
+    <div class="grid">
+      <div class="testimonial">Atendimento maravilhoso! Minha cachorra foi super bem cuidada.</div>
+      <div class="testimonial">A clínica é linda e os profissionais são muito atenciosos!</div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <div class="title">Contato</div>
+    <div class="contact">
+      <p><strong>Telefone:</strong> (11) 7414-9293</p>
+      <p><strong>Email:</strong> contato@patafeliz.com.br</p>
+      <p><strong>Redes Sociais:</strong> @clinicapatafeliz</p>
+      <img src="https://static.vecteezy.com/ti/fotos-gratis/p2/2931433-gatinho-fofo-gatinho-esta-sentado-no-sofa-gratis-foto.jpg" alt="Gatinho fofo sentado">
+    </div>
+  </section>
+
+  <footer>
+    <p>Clínica Veterinária Pata Feliz - Emergência 24h</p>
+    <p>&copy; 2025 Pata Feliz. Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    const sections = document.querySelectorAll("section");
+    const images = document.querySelectorAll("#galeria img");
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting) entry.target.classList.add("show");
+      });
+    }, { threshold:0.2 });
+
+    sections.forEach(sec => observer.observe(sec));
+    images.forEach(img => observer.observe(img));
+  </script>
+</body>
+</html>
